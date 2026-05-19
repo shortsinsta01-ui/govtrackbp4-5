@@ -1,0 +1,705 @@
+<!-- CONFIRMATION: NEITHER Mermaid JS NOR SVG were used in this output -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovTrack India - Security & State Architecture Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b0f19;
+            color: #f1f5f9;
+        }
+        .code-font {
+            font-family: 'Fira Code', monospace;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 280px;
+            max-height: 350px;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        .interactive-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid #1e293b;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col custom-scrollbar">
+
+    <nav class="border-b border-slate-800 bg-slate-950/90 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-3">
+                <span class="text-3xl">🛡️</span>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-tight text-white flex items-center gap-2">
+                        GovTrack <span class="text-blue-500">Security & Frontend Hub</span>
+                    </h1>
+                    <p class="text-xs text-slate-400 font-semibold">Rate-Limiting Controls & Dynamic State Architecture Blueprint</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-2 bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs font-semibold">
+                <button onclick="navigateToPage('discovery')" id="nav-discovery" class="px-4 py-2 bg-blue-600 text-white rounded-lg transition-all">
+                    1. Discovery Hub
+                </button>
+                <button onclick="navigateToPage('detail')" id="nav-detail" class="px-4 py-2 text-slate-400 rounded-lg transition-all">
+                    2. Project Ledger
+                </button>
+                <button onclick="navigateToPage('admin')" id="nav-admin" class="px-4 py-2 text-slate-400 rounded-lg transition-all">
+                    3. Admin Control
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+
+        <section class="bg-gradient-to-r from-blue-950/40 via-slate-900/60 to-cyan-950/40 border border-blue-900/30 p-8 rounded-3xl space-y-4">
+            <div class="flex items-center space-x-2 text-blue-400">
+                <span class="text-xl">📢</span>
+                <span class="text-xs font-bold uppercase tracking-wider">Teammate Alignment Protocol</span>
+            </div>
+            <h2 class="text-3xl font-black text-white leading-tight">
+                Team Ingestion: Keep Your <span class="text-blue-500">Code bases Decoupled</span>
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+                Database updates ko handle karne aur dynamic components launch karne ke liye is multi-view model ka sahara lein. Niche diye gaye custom navigation options ko check karein, live request queues simulators ko execute karein, aur technical parameters se database schemas secure karein.
+            </p>
+        </section>
+
+        <div id="page-discovery" class="space-y-8">
+            <section class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 border border-blue-500/20 rounded text-xs font-bold uppercase tracking-wider">Page 1 View</span>
+                <h2 class="text-2xl md:text-3xl font-black text-white">Regional Discovery & Metrics Hub</h2>
+                <p class="text-slate-400 text-xs">
+                    Macro analytics, regional project distributions, and interactive filtering components fed directly by authoritative datasets.
+                </p>
+            </section>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-slate-500 font-bold text-xs uppercase block">Total Phase 1 Cost</span>
+                    <h3 class="text-3xl font-black text-white mt-1">5,176 Cr</h3>
+                    <p class="text-[11px] text-blue-400 mt-2">Authoritative MoSPI Capital Value</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-slate-500 font-bold text-xs uppercase block">Monitored Line Items</span>
+                    <h3 class="text-3xl font-black text-white mt-1">168 Projects</h3>
+                    <p class="text-[11px] text-emerald-400 mt-2">Isolating North Indian Sectors</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <span class="text-slate-500 font-bold text-xs uppercase block">Integrity Index</span>
+                    <h3 class="text-3xl font-black text-white mt-1">99.8%</h3>
+                    <p class="text-[11px] text-amber-400 mt-2">Quarantine Security Bounds Activated</p>
+                </div>
+            </div>
+
+            <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between sm:items-center border-b border-slate-800 pb-4 gap-4">
+                    <div>
+                        <h4 class="font-bold text-white text-md">Infrastructure Financial Allocations</h4>
+                        <p class="text-xs text-slate-400 mt-0.5">Filter charts dynamically using the state selector container.</p>
+                    </div>
+                    <div>
+                        <select id="state-view-filter" onchange="triggerChartStateUpdate()" class="bg-slate-950 border border-slate-700 text-white text-xs rounded-lg px-3 py-2 focus:outline-none">
+                            <option value="ALL">All Northern Regions</option>
+                            <option value="UP">Uttar Pradesh Vector</option>
+                            <option value="UK">Uttarakhand Vector</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 flex flex-col justify-between">
+                        <h5 class="text-sm font-bold text-slate-300 mb-4">Capital Allocations by Budget Types</h5>
+                        <div class="chart-container">
+                            <canvas id="discoveryBarChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="bg-slate-950 p-6 rounded-xl border border-slate-800 flex flex-col justify-between">
+                        <h5 class="text-sm font-bold text-slate-300 mb-4">Sector Proportional Distribution</h5>
+                        <div class="chart-container">
+                            <canvas id="discoveryDoughnutChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                <h4 class="font-bold text-white text-md">Phase 1 Ingestion Database Rows</h4>
+                <div class="overflow-x-auto text-xs">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b border-slate-800 text-slate-400 font-bold">
+                                <th class="pb-3">Project Title</th>
+                                <th class="pb-3">State</th>
+                                <th class="pb-3">Original Budget</th>
+                                <th class="pb-3">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300">
+                            <tr class="border-b border-slate-900">
+                                <td class="py-4 font-semibold">Saryu Nahar CADWM Project</td>
+                                <td class="py-4">Uttar Pradesh</td>
+                                <td class="py-4 font-mono">1,673 Cr</td>
+                                <td class="py-4"><button onclick="viewProjectDetails('saryu')" class="text-blue-500 hover:text-blue-400 font-bold">Inspect Record →</button></td>
+                            </tr>
+                            <tr class="border-b border-slate-900">
+                                <td class="py-4 font-semibold">Shahpur Kandi Dam Project</td>
+                                <td class="py-4">Punjab</td>
+                                <td class="py-4 font-mono">2,286 Cr</td>
+                                <td class="py-4"><button onclick="viewProjectDetails('shahpur')" class="text-blue-500 hover:text-blue-400 font-bold">Inspect Record →</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="page-detail" class="space-y-8 hidden">
+            <section class="text-center max-w-3xl mx-auto space-y-2">
+                <span class="px-2 py-1 bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 rounded text-xs font-bold uppercase tracking-wider">Page 2 View</span>
+                <h2 class="text-2xl md:text-3xl font-black text-white" id="detail-project-title">Saryu Nahar CADWM Project</h2>
+                <p class="text-slate-400 text-xs">
+                    Granular engineering audit, chronological budget overruns, and relational political administrative tracking.
+                </p>
+            </section>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-blue-400 uppercase tracking-wider">Historical Audit Parameters</h3>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-mono bg-slate-950 p-4 rounded-xl border border-slate-900">
+                            <div>
+                                <span class="text-slate-500 block">Original Cost:</span>
+                                <span class="text-white font-bold" id="detail-orig-cost">1,673.00 Cr</span>
+                            </div>
+                            <div>
+                                <span class="text-slate-500 block">Revised Cost:</span>
+                                <span class="text-amber-400 font-bold" id="detail-rev-cost">1,673.00 Cr</span>
+                            </div>
+                            <div>
+                                <span class="text-slate-500 block">Expenditure:</span>
+                                <span class="text-emerald-400 font-bold" id="detail-expenditure">22.24 Cr</span>
+                            </div>
+                            <div>
+                                <span class="text-slate-500 block">Project Code:</span>
+                                <span class="text-white font-bold" id="detail-proj-code">mospi_1932</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 text-sm text-slate-300">
+                            <h4 class="font-bold text-white">Functional Specifications Summary</h4>
+                            <p id="detail-project-description">
+                                Massive irrigation, canal-routing infrastructure and water resource management architecture built across major basins in Uttar Pradesh to distribute resources to target agricultural sectors.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-blue-400 uppercase tracking-wider">Chronological Leadership Boundaries</h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-slate-950 p-4 rounded-xl border border-slate-900">
+                                <span class="text-[10px] text-slate-500 font-bold block uppercase tracking-wider">Governing Leader at Commencement</span>
+                                <h4 class="text-md font-bold text-white mt-1" id="detail-cm-start">Yogi Adityanath</h4>
+                                <span class="text-xs text-blue-400" id="detail-party-start">BJP Administration</span>
+                                <p class="text-[11px] text-slate-400 font-mono mt-2 border-t border-slate-900 pt-2">Commencement Date: 2019-12-31</p>
+                            </div>
+                            <div class="bg-slate-950 p-4 rounded-xl border border-slate-900">
+                                <span class="text-[10px] text-slate-500 font-bold block uppercase tracking-wider">Governing Leader at Target Completion</span>
+                                <h4 class="text-md font-bold text-white mt-1" id="detail-cm-end">Yogi Adityanath</h4>
+                                <span class="text-xs text-blue-400" id="detail-party-end">BJP Administration</span>
+                                <p class="text-[11px] text-slate-400 font-mono mt-2 border-t border-slate-900 pt-2">Target End Date: 2026-03-31</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-cyan-400 uppercase tracking-wider">Data Source Metadata</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            This dataset has been extracted and normalized from public government repositories, maintaining zero string manipulation anomalies.
+                        </p>
+                        <div class="p-3 bg-slate-950 border border-slate-900 rounded-xl text-xs font-mono text-slate-300">
+                            <div>Source: MoSPI PAIMANA</div>
+                            <div>Verification: Authoritative</div>
+                            <div>Status: Live In Production</div>
+                        </div>
+                    </div>
+
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-emerald-400 uppercase tracking-wider">Onsite Crowd Verification Logs</h3>
+                        <div class="bg-slate-950 p-3 rounded-lg border border-slate-900 text-xs text-slate-400">
+                            <div class="flex justify-between font-bold text-slate-300">
+                                <span>Contributor #482</span>
+                                <span class="text-emerald-400">Verified</span>
+                            </div>
+                            <p class="mt-1 text-slate-300">Onsite image EXIF data confirmed coordinates location matches designated boundary maps parameters.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="page-admin" class="space-y-8 hidden">
+            <section class="text-center max-w-3xl mx-auto space-y-2">
+                <span class="px-2 py-1 bg-amber-500/10 text-amber-400 border border-amber-500/20 rounded text-xs font-bold uppercase tracking-wider">Page 3 View</span>
+                <h2 class="text-2xl md:text-3xl font-black text-white">Administrative Desk & Submission Portal</h2>
+                <p class="text-slate-400 text-xs">
+                    Protected ingestion pipelines, sliding-window request lock trackers, and structured workflow automation review panels.
+                </p>
+            </section>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-white">Citizen Entry Ingest Portal</h3>
+                        <div class="space-y-3 text-xs">
+                            <div>
+                                <label class="text-slate-400 block mb-1">Project Mock Title</label>
+                                <input type="text" id="mock-form-title" value="Delhi Metro Phase 4 Link" class="w-full bg-slate-950 border border-slate-800 p-2.5 rounded-lg text-white font-semibold focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="text-slate-400 block mb-1">Target State Boundary</label>
+                                <select class="w-full bg-slate-950 border border-slate-800 p-2.5 rounded-lg text-slate-300 focus:outline-none">
+                                    <option>Delhi</option>
+                                    <option>Uttarakhand</option>
+                                    <option>Uttar Pradesh</option>
+                                </select>
+                            </div>
+                            <div class="pt-2">
+                                <button onclick="triggerRateLimiterAction()" class="w-full bg-blue-600 hover:bg-blue-700 py-2 rounded text-white font-bold transition-colors">
+                                    Submit Quarantined Entry
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+                            <h4 class="font-bold text-xs uppercase text-slate-400">Sliding Logs Monitor</h4>
+                            <span id="rate-badge" class="px-2 py-0.5 bg-emerald-500/10 text-emerald-400 rounded text-[9px] font-bold">Access Allowed</span>
+                        </div>
+                        <div class="space-y-2 text-xs">
+                            <div class="flex justify-between text-slate-400">
+                                <span>10-Min Ingest Count:</span>
+                                <span class="font-bold text-white" id="rate-counter-text">0 / 5</span>
+                            </div>
+                            <div class="w-full bg-slate-950 h-2 rounded-full overflow-hidden">
+                                <div id="rate-fill-bar" class="w-0 h-full bg-blue-500 transition-all duration-300"></div>
+                            </div>
+                        </div>
+                        <div class="bg-slate-950 p-3 rounded-lg border border-slate-900 font-mono text-[10px] text-slate-500 h-24 overflow-y-auto custom-scrollbar" id="rate-log-stream">
+                            [Redis-Sync]: Awaiting citizen pipeline payload transmissions...
+                        </div>
+                        <button onclick="resetRateLimiterSimulator()" class="w-full bg-slate-900 hover:bg-slate-800 py-1.5 rounded text-slate-400 text-[11px] transition-all border border-slate-800">
+                            Reset Request Logs
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-cyan-400 uppercase tracking-wider">Quarantine Audit Staging Table</h3>
+                        <p class="text-xs text-slate-400">
+                            Submissions are held inside isolated collections. Click Autofill via AI to calculate the administrative constraints programmatically:
+                        </p>
+
+                        <div class="bg-slate-950 border border-slate-800 p-5 rounded-xl grid grid-cols-1 md:grid-cols-2 gap-6 text-xs">
+                            <div class="space-y-2 border-r border-slate-800 pr-4">
+                                <span class="text-slate-500 font-bold uppercase text-[9px] tracking-wider block">Incoming Citizen Payload</span>
+                                <div><span class="text-slate-400 font-semibold">Project Asset:</span> Haridwar Hydel Pipeline</div>
+                                <div><span class="text-slate-400">Territory Node:</span> Uttarakhand</div>
+                                <div><span class="text-slate-400">Commencement:</span> 2004-06-15</div>
+                            </div>
+                            <div class="space-y-4 flex flex-col justify-between pl-2">
+                                <div>
+                                    <span class="text-slate-500 font-bold uppercase text-[9px] tracking-wider block mb-2">Automated Field Mapping</span>
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-slate-400">Suggested CM:</span>
+                                        <input type="text" id="admin-autofill-input" readonly value="" placeholder="Awaiting trigger" class="bg-slate-900 border border-slate-800 text-white p-1.5 rounded w-36 font-mono font-bold focus:outline-none">
+                                    </div>
+                                </div>
+                                <button onclick="executeAIAutofillResolution()" class="w-full bg-cyan-600 hover:bg-cyan-700 py-2 rounded text-white font-bold text-xs transition-colors">
+                                    🤖 Autofill via AI Timeline Lookup
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-4">
+                        <h3 class="font-bold text-sm text-slate-400 uppercase tracking-wider">Platform Implementation Architecture Summary</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-300 leading-relaxed">
+                            <div class="bg-slate-950 p-4 rounded-xl border border-slate-900 space-y-1">
+                                <h4 class="font-bold text-white">Client State Separation Router</h4>
+                                <p class="text-slate-400 text-[11px]">The interface uses a state machine variable to swap display layers instantly, eliminating browser requests latency.</p>
+                            </div>
+                            <div class="bg-slate-950 p-4 rounded-xl border border-slate-900 space-y-1">
+                                <h4 class="font-bold text-white">Server-Side Separation Layer</h4>
+                                <p class="text-slate-400 text-[11px]">Unverified citizen payloads populate isolated holding tables, protecting analytics parameters from database pollution metrics.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8 border-t border-slate-800 pt-10">
+            
+            <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center space-x-2 text-blue-400 mb-2">
+                        <span class="text-xl">🔄</span>
+                        <span class="text-xs font-bold uppercase tracking-wider">Loop Cycle 1</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Token Bucket Rate-Limiting & Security Loop</h3>
+                    <p class="text-xs text-slate-400">
+                        Niche diya gaya visual flowchart pure system limit execution flow ko explain karta hai. Har status step standard transaction loops ko trigger karta hai:
+                    </p>
+                </div>
+
+                <div class="space-y-3 pt-4 text-xs code-font">
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded text-[10px] font-bold">1</span>
+                        <div class="text-slate-300">Citizen Submit Click Card Entry Form</div>
+                    </div>
+                    <div class="w-1 h-3 bg-blue-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded text-[10px] font-bold">2</span>
+                        <div class="text-slate-300">Redis Verify Key Hash -> Check Blocked Status</div>
+                    </div>
+                    <div class="w-1 h-3 bg-blue-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-amber-500/20 text-amber-400 border border-amber-500/30 rounded text-[10px] font-bold">3</span>
+                        <div class="text-slate-300">ZCARD Logs Check -> Evaluate Ingestion window bounds</div>
+                    </div>
+                    <div class="w-1 h-3 bg-amber-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-rose-500/20 text-rose-400 border border-rose-500/30 rounded text-[10px] font-bold">4</span>
+                        <div class="text-slate-300">Block Access if Limit Violation (HTTP 429 Error Response)</div>
+                    </div>
+                    <div class="w-1 h-3 bg-rose-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded text-[10px] font-bold">5</span>
+                        <div class="text-slate-300">Lockout TTL expires back to step 1 (60 Min decay loop)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center space-x-2 text-emerald-400 mb-2">
+                        <span class="text-xl">🔄</span>
+                        <span class="text-xs font-bold uppercase tracking-wider">Loop Cycle 2</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">SPA State Transition & Real-Time Update Loop</h3>
+                    <p class="text-xs text-slate-400">
+                        Frontend views transition cycles ko explore karein. UI elements bina re-render latency hit kiye dynamic server state ko compile karte hain:
+                    </p>
+                </div>
+
+                <div class="space-y-3 pt-4 text-xs code-font">
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded text-[10px] font-bold">A</span>
+                        <div class="text-slate-300">User Toggles Selected State Dropdown in view</div>
+                    </div>
+                    <div class="w-1 h-3 bg-emerald-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded text-[10px] font-bold">B</span>
+                        <div class="text-slate-300">Dispatch API Request with custom params to backend URL</div>
+                    </div>
+                    <div class="w-1 h-3 bg-emerald-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-cyan-500/20 text-cyan-400 border border-cyan-500/30 rounded text-[10px] font-bold">C</span>
+                        <div class="text-slate-300">Construct JSON arrays response mapping details</div>
+                    </div>
+                    <div class="w-1 h-3 bg-cyan-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded text-[10px] font-bold">D</span>
+                        <div class="text-slate-300">Update Chart values datasets directly via memory indices</div>
+                    </div>
+                    <div class="w-1 h-3 bg-blue-500 ml-4"></div>
+                    <div class="flex items-center space-x-2">
+                        <span class="px-2 py-1 bg-blue-500/20 text-blue-400 border border-blue-500/30 rounded text-[10px] font-bold">E</span>
+                        <div class="text-slate-300">chart.update() triggers dynamic transition animations</div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="interactive-card p-6 rounded-2xl border border-slate-800 space-y-6">
+            <div class="flex items-center space-x-2 text-yellow-400 border-b border-slate-800 pb-3">
+                <span class="text-2xl">🎓</span>
+                <h3 class="text-lg font-bold">Uncompromising Project Defense Core (Viva QA)</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs leading-relaxed text-slate-300">
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 space-y-2">
+                    <h4 class="font-bold text-white text-sm">Why implement sliding-window logs instead of fixed-window limit counters?</h4>
+                    <p>
+                        Fixed-window rate limiters are vulnerable to traffic burst bypasses right at the edge boundary transitions. If a user sends 5 requests in the last second of Window A and 5 requests in the first second of Window B, they successfully deliver 10 payloads within 2 seconds without triggering limits. Sliding-window logs verify exact millisecond timestamps iteratively, eliminating boundary bypass exploits entirely.
+                    </p>
+                </div>
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-800 space-y-2">
+                    <h4 class="font-bold text-white text-sm">How does the platform preserve intermediary legal immunity (Safe Harbor)?</h4>
+                    <p>
+                        Under Section 79 of the IT Act, 2000, passive hosts are shielded from third-party content liabilities only if they possess no editorial curation control and establish proactive notice-and-takedown systems. By routing user data to an isolated "pending" quarantine staging table and removing problematic records within 36 hours of notice, the platform retains complete safety protections.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-800 py-12 mt-20 text-center text-xs text-slate-500">
+        <p class="max-w-3xl mx-auto leading-relaxed">
+            GovTrack Security Environment Sandbox Core. Built strictly on secure Intermediary Standards (Section 79 IT Act 2000).
+        </p>
+        <p class="mt-2">&copy; 2026 GovTrack India. All Infrastructure Metrics Grounded via MoSPI Parameters.</p>
+    </footer>
+
+    <script>
+        const pagesList = ['discovery', 'detail', 'admin'];
+
+        function navigateToPage(targetPageId) {
+            pagesList.forEach(pId => {
+                const element = document.getElementById('page-' + pId);
+                const navButton = document.getElementById('nav-' + pId);
+                if (pId === targetPageId) {
+                    element.classList.remove('hidden');
+                    navButton.className = "px-4 py-2 bg-blue-600 text-white rounded-lg custom-nav-btn";
+                } else {
+                    element.classList.add('hidden');
+                    navButton.className = "px-4 py-2 text-slate-400 rounded-lg custom-nav-btn";
+                }
+            });
+        }
+
+        const projectRecords = {
+            saryu: {
+                title: "Saryu Nahar CADWM Project",
+                origCost: "1,673.00 Cr",
+                revCost: "1,673.00 Cr",
+                exp: "22.24 Cr",
+                code: "mospi_1932",
+                desc: "Massive irrigation, canal-routing infrastructure and water resource management architecture built across major basins in Uttar Pradesh to distribute resources to target agricultural sectors.",
+                cmStart: "Yogi Adityanath",
+                cmEnd: "Yogi Adityanath",
+                party: "BJP Administration"
+            },
+            shahpur: {
+                title: "Shahpur Kandi Dam Project",
+                origCost: "2,286.00 Cr",
+                revCost: "2,715.70 Cr",
+                exp: "2,201.94 Cr",
+                code: "mospi_1933",
+                desc: "Strategic hydel infrastructure and irrigation project situated along the regional border blocks of Punjab and Jammu & Kashmir, engineered to regulate water resource assets.",
+                cmStart: "Captain Amarinder Singh",
+                cmEnd: "Bhagwant Mann",
+                party: "INC / AAP Transitions"
+            }
+        };
+
+        function viewProjectDetails(projectKey) {
+            const data = projectRecords[projectKey];
+            if (data) {
+                document.getElementById('detail-project-title').innerText = data.title;
+                document.getElementById('detail-orig-cost').innerText = data.origCost;
+                document.getElementById('detail-rev-cost').innerText = data.revCost;
+                document.getElementById('detail-expenditure').innerText = data.exp;
+                document.getElementById('detail-proj-code').innerText = data.code;
+                document.getElementById('detail-project-description').innerText = data.desc;
+                document.getElementById('detail-cm-start').innerText = data.cmStart;
+                document.getElementById('detail-cm-end').innerText = data.cmEnd;
+                document.getElementById('detail-party-start').innerText = data.party;
+                document.getElementById('detail-party-end').innerText = data.party;
+
+                navigateToPage('detail');
+            }
+        }
+
+        let rateCounter = 0;
+        let blockActive = false;
+
+        function triggerRateLimiterAction() {
+            const stream = document.getElementById('rate-log-stream');
+            const counterText = document.getElementById('rate-counter-text');
+            const fillBar = document.getElementById('rate-fill-bar');
+            const badge = document.getElementById('rate-badge');
+
+            if (blockActive) {
+                stream.innerHTML += `<div>[BLOCKING ERROR]: Request rejected. 429 cooling system lock active.</div>`;
+                stream.scrollTop = stream.scrollHeight;
+                return;
+            }
+
+            rateCounter++;
+            if (rateCounter <= 5) {
+                counterText.innerText = `${rateCounter} / 5`;
+                fillBar.style.width = `${rateCounter * 20}%`;
+                stream.innerHTML += `<div>[Ingest Log]: Entry payload written to sandbox pipeline memory index #${rateCounter}</div>`;
+            }
+
+            if (rateCounter === 5) {
+                blockActive = true;
+                counterText.innerText = "LOCKED";
+                fillBar.className = "w-full h-full bg-rose-600 transition-all duration-300";
+                badge.innerText = "429 Hard Block";
+                badge.className = "px-2 py-0.5 bg-rose-500/10 text-rose-400 rounded text-[9px] font-bold";
+                stream.innerHTML += `<div class="text-rose-400 font-bold">[CRITICAL]: Ingest frequency triggered lockout bounds! Restricting connections for 60 minutes.</div>`;
+            }
+            stream.scrollTop = stream.scrollHeight;
+        }
+
+        function resetRateLimiterSimulator() {
+            rateCounter = 0;
+            blockActive = false;
+            document.getElementById('rate-counter-text').innerText = "0 / 5";
+            document.getElementById('rate-fill-bar').style.width = "0%";
+            document.getElementById('rate-fill-bar').className = "w-0 h-full bg-blue-500 transition-all duration-300";
+            document.getElementById('rate-badge').innerText = "Access Allowed";
+            document.getElementById('rate-badge').className = "px-2 py-0.5 bg-emerald-500/10 text-emerald-400 rounded text-[9px] font-bold";
+            document.getElementById('rate-log-stream').innerHTML = "[Redis-Sync]: Sliding logs cleared. Ready for next test vector.";
+        }
+
+        function executeAIAutofillResolution() {
+            const inputField = document.getElementById('admin-autofill-input');
+            inputField.value = "Calculating...";
+            setTimeout(() => {
+                inputField.value = "N. D. Tiwari";
+            }, 700);
+        }
+
+        function wrapLabels(labels) {
+            return labels.map(label => {
+                if (label.length <= 16) return label;
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + word).length > 16) {
+                        if(currentLine.trim() !== '') lines.push(currentLine.trim());
+                        currentLine = word + ' ';
+                    } else {
+                        currentLine += word + ' ';
+                    }
+                });
+                if(currentLine.trim() !== '') lines.push(currentLine.trim());
+                return lines;
+            });
+        }
+
+        const standardTooltipConfig = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                                return label.join(' ');
+                            } else {
+                                return label;
+                            }
+                        }
+                    }
+                },
+                legend: {
+                    position: 'bottom',
+                    labels: { color: '#94a3b8', font: { family: "'Plus Jakarta Sans', sans-serif" } }
+                }
+            },
+            responsive: true,
+            maintainAspectRatio: false
+        };
+
+        const chartDatasetsMock = {
+            ALL: {
+                bar: [1673, 2286, 1217],
+                doughnut: [55, 30, 15]
+            },
+            UP: {
+                bar: [1673, 0, 0],
+                doughnut: [90, 5, 5]
+            },
+            UK: {
+                bar: [0, 650, 425],
+                doughnut: [10, 60, 30]
+            }
+        };
+
+        const ctxBar = document.getElementById('discoveryBarChart').getContext('2d');
+        const rawBarLabels = ['Saryu Nahar Allocations', 'Shahpur Kandi Assets', 'JPNI Transit Budgets'];
+        const barChartInstance = new Chart(ctxBar, {
+            type: 'bar',
+            data: {
+                labels: wrapLabels(rawBarLabels),
+                datasets: [{
+                    label: 'Original Cost (Cr INR)',
+                    data: chartDatasetsMock.ALL.bar,
+                    backgroundColor: '#2563eb',
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                ...standardTooltipConfig,
+                scales: {
+                    x: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8' } },
+                    y: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8' } }
+                }
+            }
+        });
+
+        const ctxPie = document.getElementById('discoveryDoughnutChart').getContext('2d');
+        const rawPieLabels = ['Water Resource Networks', 'Civil Aviation Links', 'Urban Rail Infrastructures'];
+        const doughnutChartInstance = new Chart(ctxPie, {
+            type: 'doughnut',
+            data: {
+                labels: wrapLabels(rawPieLabels),
+                datasets: [{
+                    data: chartDatasetsMock.ALL.doughnut,
+                    backgroundColor: ['#2563eb', '#06b6d4', '#f59e0b'],
+                    borderWidth: 2,
+                    borderColor: '#0b0f19'
+                }]
+            },
+            options: standardTooltipConfig
+        });
+
+        function triggerChartStateUpdate() {
+            const filterKey = document.getElementById('state-view-filter').value;
+            barChartInstance.data.datasets[0].data = chartDatasetsMock[filterKey].bar;
+            doughnutChartInstance.data.datasets[0].data = chartDatasetsMock[filterKey].doughnut;
+            
+            barChartInstance.update();
+            doughnutChartInstance.update();
+        }
+    </script>
+</body>
+</html>
